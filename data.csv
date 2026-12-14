@@ -1,0 +1,49 @@
+review_text,technique_category
+My eyeshadow looks patchy and the color is uneven on my eyelid.,eyeshadow_blending
+I cannot blend the edges of my eyeshadow smoothly.,eyeshadow_blending
+My eyeshadow has harsh lines between the colors.,eyeshadow_blending
+The transition shade looks streaky when I apply it.,eyeshadow_blending
+My eyeshadow looks muddy when I mix two colors.,eyeshadow_blending
+I want a softer gradient between my lid and crease colors.,eyeshadow_blending
+The shadow keeps gathering in one spot instead of blending.,eyeshadow_blending
+How can I make the edges of my eyeshadow look more diffused?,eyeshadow_blending
+My eyeliner looks different on each eye.,eyeliner
+I have trouble making an even eyeliner line.,eyeliner
+My eyeliner wing looks uneven from side to side.,eyeliner
+The eyeliner skips and leaves gaps along my lash line.,eyeliner
+I cannot make a smooth small wing with eyeliner.,eyeliner
+My eyeliner smudges soon after I apply it.,eyeliner
+How do I make both eyeliner wings look more similar?,eyeliner
+My pencil liner looks rough instead of smooth.,eyeliner
+My foundation looks streaky after I apply it.,foundation_application
+My foundation separates around my nose.,foundation_application
+My base makeup looks cakey in some areas.,foundation_application
+I see dry patches after applying foundation.,foundation_application
+My foundation does not seem to blend near my jawline.,foundation_application
+My base looks uneven after I layer concealer and foundation.,foundation_application
+How can I apply foundation in a more even thin layer?,foundation_application
+My foundation gathers around areas that move a lot.,foundation_application
+My eyebrows look different from each other after filling them in.,brow_application
+My brow pencil makes my eyebrows look too harsh.,brow_application
+I have trouble making the front of my brows look soft.,brow_application
+My brow product looks patchy in some spots.,brow_application
+How can I make my filled-in brows look more natural?,brow_application
+My eyebrow outline looks uneven.,brow_application
+The brow powder looks too dark when I apply it.,brow_application
+My brow gel leaves little clumps in my brows.,brow_application
+My lipstick looks uneven around the edges.,lip_application
+My lip liner does not look smooth around my lips.,lip_application
+My lipstick feathers outside the lip line.,lip_application
+The color looks patchy after I apply lipstick.,lip_application
+How can I make my lip color look more even?,lip_application
+My lip gloss gathers in some areas.,lip_application
+I find it hard to make both sides of my lip line look even.,lip_application
+My lipstick fades unevenly during the day.,lip_application
+My mascara clumps my lashes together.,mascara_application
+My mascara leaves smudges under my eyes.,mascara_application
+My lashes look spidery after applying mascara.,mascara_application
+I have trouble applying mascara without touching my eyelid.,mascara_application
+My mascara flakes after a while.,mascara_application
+How can I separate my lashes after applying mascara?,mascara_application
+My mascara makes my lashes look uneven.,mascara_application
+There are small mascara clumps near the lash tips.,mascara_application
